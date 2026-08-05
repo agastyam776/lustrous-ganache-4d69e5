@@ -1,0 +1,64 @@
+{
+  "entities": {
+    "users": {
+      "title": "Users",
+      "description": "User profiles and aggregate stats",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "targetBand": { "type": "string" },
+        "xp": { "type": "number" },
+        "sessions": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["uid", "email"]
+    },
+    "history": {
+      "title": "Practice History",
+      "description": "Recorded scores and test history for users",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "id": { "type": "string" },
+        "date": { "type": "string" },
+        "type": { "type": "string" },
+        "band": { "type": "number" },
+        "score100": { "type": "number" },
+        "notes": { "type": "string" }
+      },
+      "required": ["userId", "id", "date", "type"]
+    },
+    "settings": {
+      "title": "User Settings",
+      "description": "Preferences and target band settings",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "targetBand": { "type": "string" },
+        "voiceGender": { "type": "string" },
+        "autoPlayAudio": { "type": "boolean" },
+        "focusArea": { "type": "string" }
+      },
+      "required": ["userId"]
+    },
+    "knowledge_base": {
+      "title": "Knowledge Base Documents",
+      "description": "Uploaded study notes, articles, and training materials",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "content": { "type": "string" },
+        "fileType": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "size": { "type": "number" }
+      },
+      "required": ["id", "title", "content"]
+    }
+  }
+}

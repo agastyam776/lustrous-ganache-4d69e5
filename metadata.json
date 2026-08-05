@@ -1,0 +1,6 @@
+{
+  "name": "SPEAKIFY - IELTS AI Trainer & Voice Suite",
+  "description": "Complete IELTS Band 8 Trainer with AI Voice Conversation, AMCAT employability test, CEFR level assessment, Writing evaluator, Speaking examiner, Grammar & Tenses labs, Call simulator, and AI Dictionary.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
